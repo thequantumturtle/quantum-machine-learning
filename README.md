@@ -80,6 +80,15 @@ After saving local notebook changes and updating your course checkout with `git 
 
 If you already have JupyterLab running, refresh its file browser after pulling. This repository contains the student exercise notebook only; completed instructor solutions remain private.
 
+## Lab 4 — Variational Quantum Classifiers
+
+Lab 4 is ungraded guided practice. **No submission required.** Train a two-qubit classifier in PennyLane and PyTorch, compare it with a classical MLP, and inspect where their predictions disagree.
+
+- [Lab 4 Jupyter notebook](labs/lab-04-variational-classifiers/lab.ipynb)
+- [Lab 4 reading preview](labs/lab-04-variational-classifiers/lab-preview.md)
+
+Use the notebook’s Python setup instructions and run the imports cell before class to check your environment.
+
 ## Homework 1 — Quantum Kernel Classification
 
 The longer coding assignment extends Lab 2. Its starter is at `homework/hw-01-quantum-kernel-classification/hw.ipynb`. The instructor will announce when the homework is assigned and its due date; having the starter in the repository does **not** mean it is already due.
