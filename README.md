@@ -93,6 +93,13 @@ Use the notebook’s Python setup instructions and run the imports cell before c
 
 The longer coding assignment extends Lab 2. Its starter is at `homework/hw-01-quantum-kernel-classification/hw.ipynb`. The instructor will announce when the homework is assigned and its due date; having the starter in the repository does **not** mean it is already due.
 
+## Homework 2 — Benchmarking Variational Quantum Classifiers
+
+Build on Lab 4 by comparing two circuit depths and a classical MLP on three repeated splits. Submit your executed notebook on Canvas; see Canvas for the deadline.
+
+- [Homework 2 Jupyter notebook](homework/hw-02-variational-classifier-benchmarking/hw.ipynb)
+- [Homework 2 reading preview](homework/hw-02-variational-classifier-benchmarking/hw-preview.md)
+
 ## Source material
 
 Conceptual inspiration: *A Practical Guide to Quantum Machine Learning and Quantum Optimization*, Chapter 9, and Fall 2026 course lectures. These notebooks are original course exercises, not reproductions of the textbook.
